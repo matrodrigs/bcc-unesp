@@ -1,64 +1,68 @@
-<img src="logo-unesp.png" alt="Logotipo da UNESP" width="110">
+<h1 align="center">BCC · UNESP Bauru</h1>
 
-# BCC · UNESP Bauru
+<p align="center">Exercícios e projetos da minha graduação em Ciência da Computação.</p>
 
-<p><samp>Ciência da Computação · Arquivo acadêmico</samp></p>
-
-Exercícios, listas e projetos desenvolvidos durante a graduação na **UNESP, campus de Bauru**.
-O conteúdo acompanha o estudo de hardware digital, estruturas de dados em C, lógica formal e
-orientação a objetos em Java, incluindo interfaces Swing, concorrência, redes e persistência com HSQLDB.
-
-[Disciplinas](#disciplinas) · [Como executar](#como-executar)
+<p align="center">
+  <samp><a href="#disciplinas">Disciplinas</a> · <a href="#projetos-em-destaque">Projetos</a> · <a href="#listas">Listas</a> · <a href="#como-executar">Como executar</a></samp>
+</p>
 
 ## Disciplinas
 
-| Disciplina | Linguagem | Conteúdo disponível |
-| --- | --- | --- |
-| [Arquitetura de Computadores](arquitetura-de-computadores) | Hardware digital | [Diagrama de computador com 8031](arquitetura-de-computadores/projeto-computador-8031.pdf) |
-| [Estrutura de Dados I](estrutura-de-dados-1) | C | 2 listas, 12 exercícios |
-| [Lógica Computacional](logica-computacional) | Lógica formal | [Silogismos categóricos](logica-computacional/silogismos-categoricos.pdf) |
-| [Programação Orientada a Objetos](programacao-orientada-a-objetos) | Java | 10 listas, aplicações de terminal, Swing, threads, redes e persistência |
-
-### Estrutura de Dados I
-
-| Lista | Tópicos principais |
+| Disciplina | Acesso direto |
 | --- | --- |
-| [Lista 01](estrutura-de-dados-1/lista-01) | Inserção ordenada, listas encadeadas e lista duplamente encadeada |
-| [Lista 02](estrutura-de-dados-1/lista-02) | Pilhas, filas, deques, escalonamento, expressões e simulações |
+| [Arquitetura de Computadores](arquitetura-de-computadores) | [Diagrama do computador com 8031](arquitetura-de-computadores/projeto-computador-8031.pdf) |
+| [Estrutura de Dados I](estrutura-de-dados-1) | 12 exercícios em C sobre [listas encadeadas](estrutura-de-dados-1/lista-01), [pilhas e filas](estrutura-de-dados-1/lista-02) |
+| [Lógica Computacional](logica-computacional) | [Silogismos categóricos](logica-computacional/silogismos-categoricos.pdf) |
+| [Programação Orientada a Objetos](programacao-orientada-a-objetos) | 10 listas em Java e [apostila de POO](programacao-orientada-a-objetos/apostila-poo-java.pdf) |
 
-### Programação Orientada a Objetos
+## Projetos em destaque
 
-Material de apoio: [apostila de POO em Java](programacao-orientada-a-objetos/apostila-poo-java.pdf).
+- **[Delivery System](programacao-orientada-a-objetos/lista-08/DeliverySystemGuiAndDB/README.md)** começou [no terminal](programacao-orientada-a-objetos/lista-02/DeliverySystem), ganhou [uma interface Swing](programacao-orientada-a-objetos/lista-07/DeliverySystemGui) e passou a salvar pedidos em um banco HSQLDB.
+- **[Simulador de tarefas](estrutura-de-dados-1/lista-02/Ex9.c)** guarda as tarefas pendentes em um deque e as concluídas em outro. O comando `undo` devolve a última tarefa à fila.
+- **[Jogo da velha em rede](programacao-orientada-a-objetos/lista-10/JogoDaVelha/README.md)** conecta dois jogadores a um servidor Java por meio de sockets.
 
-| Lista | Tópicos e projetos |
+## Listas
+
+<details>
+<summary><strong>Estrutura de Dados I</strong> · 2 listas em C</summary>
+
+| Lista | Conteúdo |
 | --- | --- |
-| [Lista 01](programacao-orientada-a-objetos/lista-01) | Fundamentos de Java, vetores, matrizes e `StudentsManager` |
-| [Lista 02](programacao-orientada-a-objetos/lista-02) | Modelagem orientada a objetos e `DeliverySystem` no terminal |
-| [Lista 03](programacao-orientada-a-objetos/lista-03) | Exceções, validação de entrada e encapsulamento de arrays |
-| [Lista 04](programacao-orientada-a-objetos/lista-04) | Implementações de coleções e resolução de problemas |
-| [Lista 05](programacao-orientada-a-objetos/lista-05) | Primeiras interfaces gráficas com Java Swing |
-| [Lista 06](programacao-orientada-a-objetos/lista-06) | Eventos, calculadoras e editor de texto modular |
-| [Lista 07](programacao-orientada-a-objetos/lista-07) | Evolução do `DeliverySystem` para uma interface Swing |
-| [Lista 08](programacao-orientada-a-objetos/lista-08) | Persistência com HSQLDB, DAO e interface gráfica |
-| [Lista 09](programacao-orientada-a-objetos/lista-09) | Threads, processamento concorrente e sincronização com Swing |
-| [Lista 10](programacao-orientada-a-objetos/lista-10) | Sockets e jogo da velha cliente-servidor com interface Swing |
+| [01](estrutura-de-dados-1/lista-01) | Inserção ordenada, listas encadeadas e duplamente encadeadas |
+| [02](estrutura-de-dados-1/lista-02) | Pilhas, filas, deques, escalonamento e avaliação de expressões |
+
+</details>
+
+<details>
+<summary><strong>Programação Orientada a Objetos</strong> · 10 listas em Java</summary>
+
+| Lista | Conteúdo |
+| --- | --- |
+| [01](programacao-orientada-a-objetos/lista-01) | Vetores, matrizes e cadastro de alunos com `StudentsManager` |
+| [02](programacao-orientada-a-objetos/lista-02) | Modelagem de pedidos no Delivery System |
+| [03](programacao-orientada-a-objetos/lista-03) | Exceções, validação de entradas e encapsulamento de vetores |
+| [04](programacao-orientada-a-objetos/lista-04) | Implementação de coleções |
+| [05](programacao-orientada-a-objetos/lista-05) | Primeiras interfaces em Swing |
+| [06](programacao-orientada-a-objetos/lista-06) | Tratamento de eventos em calculadoras e editor de texto |
+| [07](programacao-orientada-a-objetos/lista-07) | Interface gráfica do Delivery System |
+| [08](programacao-orientada-a-objetos/lista-08) | Persistência de dados com HSQLDB e DAO |
+| [09](programacao-orientada-a-objetos/lista-09) | Threads, concorrência e sincronização com Swing · [Lista em PDF](programacao-orientada-a-objetos/lista-09/lista-09.pdf) |
+| [10](programacao-orientada-a-objetos/lista-10) | Comunicação entre cliente e servidor no jogo da velha |
+
+</details>
 
 ## Como executar
 
-### Requisitos
-
-- [JDK 11 ou superior](https://adoptium.net/temurin/releases/?version=11) para os projetos Java.
-- GCC ou Clang para os exercícios em C.
-- Git para clonar o repositório.
+Clone o repositório com Git. Cada exemplo abaixo começa na raiz de `bcc-unesp`.
 
 ```bash
 git clone https://github.com/matrodrigs/bcc-unesp.git
 cd bcc-unesp
 ```
 
-### Exemplo em Java
+### Java · Equações do segundo grau
 
-Cada lista é independente. A partir da raiz do repositório, entre na pasta da classe desejada:
+Com o [JDK 11 ou superior](https://adoptium.net/temurin/releases/?version=11), compile e execute [Solver.java](programacao-orientada-a-objetos/lista-03/Solver.java).
 
 ```bash
 cd programacao-orientada-a-objetos/lista-03
@@ -66,11 +70,11 @@ javac Solver.java
 java Solver
 ```
 
-Projetos com pacotes ou bibliotecas possuem comandos próprios. Consulte o README ou os arquivos da respectiva pasta antes da execução.
+Digite os coeficientes `1`, `-5` e `6`, um por vez. As raízes esperadas são `3` e `2`.
 
-### Exemplo em C
+### C · Inserção ordenada
 
-A partir da raiz do repositório:
+Compile [Ex1.c](estrutura-de-dados-1/lista-01/Ex1.c) com GCC ou substitua `gcc` por `clang`.
 
 ```bash
 cd estrutura-de-dados-1/lista-01
@@ -78,20 +82,14 @@ gcc Ex1.c -o ex1
 ./ex1
 ```
 
-No Windows, execute o binário com `.\ex1.exe`. Alguns exercícios usam APIs específicas de Windows ou POSIX; nesses casos, compile no ambiente correspondente.
+No Windows, execute `.\ex1.exe`. Alguns exercícios usam funções específicas do Windows ou de sistemas POSIX.
 
-## Organização
+### Organização dos arquivos
 
-Use as tabelas de disciplinas para chegar à lista ou ao projeto desejado. As pastas seguem
-`disciplina/lista/projeto`, quando há um projeto completo; exercícios avulsos ficam diretamente
-na lista. Cada programa é compilado separadamente.
-
-Os diretórios de disciplinas e listas usam `kebab-case`, sem espaços ou acentos. Classes e
-projetos preservam os nomes das linguagens. Instruções específicas ficam junto ao respectivo
-projeto, como no [Delivery System com HSQLDB](programacao-orientada-a-objetos/lista-08/DeliverySystemGuiAndDB/README.md).
+Cada programa é independente. Os exercícios avulsos ficam em `disciplina/lista`. Projetos com várias classes ou bibliotecas ficam em `disciplina/lista/projeto` e podem ter instruções próprias no README da pasta.
 
 ## Licença
 
-O conteúdo deste repositório está disponível sob a [Licença MIT](LICENSE).
+Conteúdo disponível sob a [licença MIT](LICENSE).
 
 <sub>Organizado por <a href="https://github.com/matrodrigs">Mateus Rodrigues</a>.</sub>
